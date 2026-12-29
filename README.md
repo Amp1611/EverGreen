@@ -1,4 +1,4 @@
-# relay
+# EverGreen
 
 A chat app that keeps your conversation history on your own machine and
 automatically switches to another model when one hits its usage limit.
